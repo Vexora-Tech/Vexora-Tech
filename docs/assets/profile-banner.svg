@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Vansh Kumar — Software Engineer, Web Development, AI/ML and DSA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b1f3a"/>
+      <stop offset="1" stop-color="#123b5c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.55" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="400" fill="url(#bg)"/>
+  <circle cx="1040" cy="40" r="190" fill="#2563eb" opacity="0.20"/>
+  <circle cx="1130" cy="360" r="150" fill="#059669" opacity="0.16"/>
+  <g stroke="#38bdf8" stroke-opacity="0.16">
+    <path d="M760 330 L900 210 L1010 270 L1140 120" fill="none" stroke-width="2"/>
+    <circle cx="760" cy="330" r="5" fill="#38bdf8"/>
+    <circle cx="900" cy="210" r="5" fill="#818cf8"/>
+    <circle cx="1010" cy="270" r="5" fill="#34d399"/>
+    <circle cx="1140" cy="120" r="5" fill="#38bdf8"/>
+  </g>
+  <rect x="72" y="66" width="86" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="145" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="800" fill="#f8fafc">Vansh Kumar</text>
+  <text x="74" y="196" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="650" fill="#bae6fd">Software Engineer</text>
+  <text x="74" y="242" font-family="Inter, Arial, sans-serif" font-size="25" fill="#cbd5e1">Web Development  •  AI/ML  •  DSA in Java</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="19" font-weight="650">
+    <rect x="72" y="286" width="112" height="42" rx="21" fill="#0f2a44" stroke="#38bdf8" stroke-opacity="0.55"/>
+    <text x="98" y="314" fill="#e0f2fe">React</text>
+    <rect x="198" y="286" width="118" height="42" rx="21" fill="#172554" stroke="#818cf8" stroke-opacity="0.55"/>
+    <text x="224" y="314" fill="#e0e7ff">Node.js</text>
+    <rect x="330" y="286" width="92" height="42" rx="21" fill="#052e2b" stroke="#34d399" stroke-opacity="0.55"/>
+    <text x="358" y="314" fill="#d1fae5">AI/ML</text>
+    <rect x="436" y="286" width="92" height="42" rx="21" fill="#3b0764" stroke="#c084fc" stroke-opacity="0.5"/>
+    <text x="466" y="314" fill="#f3e8ff">Java</text>
+  </g>
+  <g filter="url(#glow)" font-family="JetBrains Mono, Consolas, monospace">
+    <rect x="790" y="92" width="330" height="216" rx="22" fill="#020617" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <circle cx="824" cy="124" r="7" fill="#f87171"/>
+    <circle cx="850" cy="124" r="7" fill="#fbbf24"/>
+    <circle cx="876" cy="124" r="7" fill="#34d399"/>
+    <text x="824" y="176" font-size="21" fill="#7dd3fc">const focus = [</text>
+    <text x="852" y="210" font-size="21" fill="#e2e8f0">"web", "ai/ml",</text>
+    <text x="852" y="244" font-size="21" fill="#e2e8f0">"dsa"</text>
+    <text x="824" y="278" font-size="21" fill="#7dd3fc">];</text>
+  </g>
+</svg>

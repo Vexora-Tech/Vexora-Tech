@@ -1,81 +1,50 @@
-Hi, I’m Vansh Dhaka 👋
+![Vansh Kumar — Software Engineer | Web Development | AI/ML | DSA](docs/assets/profile-banner.svg)
 
-Software Engineer | Full-Stack Development | AI/ML
+# Hi, I'm Vansh Kumar 👋
 
-I build software applications with a focus on full-stack web development, problem-solving, and practical implementation.
+**Software Engineer | Web Development | AI/ML | DSA in Java**
 
-My work spans frontend development, backend technologies, API integration, and programming fundamentals. I enjoy turning ideas into functional applications, exploring new technologies, and improving through hands-on development.
+I'm a Delhi-based software engineer working across web development, AI-powered applications and data structures & algorithms. I build responsive React interfaces, full-stack JavaScript applications and practical tools that turn ideas into usable products.
 
-⸻
+## What I work on
 
-💻 Technical Skills
+- **Web development:** React, Tailwind CSS, Node.js, Express, REST APIs and MongoDB
+- **AI/ML:** AI-powered applications, LLM API integration and prompt-driven product features
+- **DSA:** Java problem-solving across arrays, strings, recursion, linked lists, stacks, queues and greedy algorithms
 
-Programming Languages
+## Featured projects
 
-* Java
-* JavaScript
-* Python
+| Project | Highlights |
+| --- | --- |
+| [AI Code Reviewer](https://github.com/Vexora-Tech/AI-Code-Reviewer) | Monaco-based editor with support for 15 languages and AI-generated reviews covering code quality, bugs, explanations and improvements. |
+| [AI Chatbot](https://github.com/Vexora-Tech/AI-Chatbot) | React chatbot with Markdown responses, saved conversations, chat history, dark mode and local persistence. |
+| [Expense Manager](https://github.com/Vexora-Tech/Expense-Manager) | Fintech-style dashboard with balance hero, spending donut, filters, editing/deletion and browser-local storage. |
+| [Shopping App](https://github.com/Vexora-Tech/Shopping-app) | Editorial e-commerce storefront with search, filters, sorting, quick view, working cart and honest demo checkout. |
+| [Java DSA](https://github.com/Vexora-Tech/DSA-Java) | Structured Java practice organised by topic, from programming fundamentals to recursion, linked lists, stacks, queues and greedy algorithms. |
 
-Frontend Development
+More projects: [Travel Adviser](https://github.com/Vexora-Tech/Travel-Adviser) · [neststay (Node.js + Express)](https://github.com/Vexora-Tech/Node.js-airbnb) · [Real-Time Weather App](https://github.com/Vexora-Tech/Real-Time-Weather-App) · [Quiz App](https://github.com/Vexora-Tech/Quiz-App)
 
-* HTML5
-* CSS3
-* React.js
-* Tailwind CSS
+## Tech stack
 
-Backend Development
+- **Frontend:** React, JavaScript, HTML5, CSS3, Tailwind CSS, Material UI
+- **Backend:** Node.js, Express, REST APIs
+- **Database:** MongoDB
+- **Languages:** JavaScript, Java, Python
+- **Tools:** Git, GitHub, Vite, Axios, Monaco Editor
+- **Core concepts:** Data structures & algorithms, OOP, API integration, problem-solving
 
-* Node.js
-* Express.js
-* REST APIs
+## Current focus
 
-Database & Developer Tools
+- Building production-quality web applications with React and Node.js
+- Creating practical AI/ML-powered product experiences
+- Strengthening DSA and software engineering fundamentals in Java
+- Improving code quality, architecture and developer experience
 
-* MongoDB
-* Git
-* GitHub
+## Let's connect
 
-Core Concepts
+I'm interested in collaborating on web and AI-powered products, connecting with developers and founders, and helping clients build clean, responsive web experiences.
 
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Problem Solving
-* API Integration
+- LinkedIn: [Vansh Kumar](https://www.linkedin.com/in/vansh-dhaka)
+- GitHub: [@Vexora-Tech](https://github.com/Vexora-Tech)
 
-⸻
-
-🚀 Selected Projects
-
-|Project               |Repository                                                        |
-|----------------------|------------------------------------------------------------------|
-|AI Code Reviewer      |[View Repository](https://github.com/Vexora-Tech/AI-Code-Reviewer)|
-|AI Chatbot            |[View Repository](https://github.com/Vexora-Tech/AI-Chatbot)      |
-|Expense Manager       |[View Repository](https://github.com/Vexora-Tech/Expense-Manager) |
-|Shopping App          |[View Repository](https://github.com/Vexora-Tech/Shopping-app)    |
-|Travel Adviser        |[View Repository](https://github.com/Vexora-Tech/Travel-Adviser)  |
-|Node.js Airbnb Project|[View Repository](https://github.com/Vexora-Tech/Node.js-airbnb)  |
-|Java DSA              |[View Repository](https://github.com/Vexora-Tech/DSA-Java)        |
-
-⸻
-
-🧠 Current Technical Focus
-
-* Building React applications and improving frontend architecture.
-* Developing backend applications with Node.js and Express.
-* Strengthening Java, DSA, and problem-solving skills.
-* Exploring AI/ML and AI-powered applications.
-* Improving software development practices through practical projects.
-
-⸻
-
-🤝 Let’s Connect
-
-I’m open to connecting with developers, collaborating on interesting projects, contributing to open source, and exploring professional opportunities.
-
-GitHub: Vexora-Tech
-
-⸻
-
-<p align="center">
-  <b>Building projects. Solving problems. Engineering solutions.</b>
-</p>
+**Building projects. Solving problems. Engineering solutions.**
