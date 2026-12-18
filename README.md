@@ -16,13 +16,13 @@ I'm a Delhi-based software engineer working across web development, AI-powered a
 
 | Project | Highlights |
 | --- | --- |
-| [AI Code Reviewer](https://github.com/Vexora-Tech/AI-Code-Reviewer) | Monaco-based editor with support for 15 languages and AI-generated reviews covering code quality, bugs, explanations and improvements. |
-| [AI Chatbot](https://github.com/Vexora-Tech/AI-Chatbot) | React chatbot with Markdown responses, saved conversations, chat history, dark mode and local persistence. |
-| [Expense Manager](https://github.com/Vexora-Tech/Expense-Manager) | Fintech-style dashboard with balance hero, spending donut, filters, editing/deletion and browser-local storage. |
-| [Shopping App](https://github.com/Vexora-Tech/Shopping-app) | Editorial e-commerce storefront with search, filters, sorting, quick view, working cart and honest demo checkout. |
-| [Java DSA](https://github.com/Vexora-Tech/DSA-Java) | Structured Java practice organised by topic, from programming fundamentals to recursion, linked lists, stacks, queues and greedy algorithms. |
+| [AI Code Reviewer](https://github.com/Vexora-Tech/ai-code-reviewer) | Monaco-based editor with support for 15 languages and AI-generated reviews covering code quality, bugs, explanations and improvements. |
+| [AI Chatbot](https://github.com/Vexora-Tech/ai-chatbot) | React chatbot with Markdown responses, saved conversations, chat history, dark mode and local persistence. |
+| [Expense Manager](https://github.com/Vexora-Tech/expense-manager) | Fintech-style dashboard with balance hero, spending donut, filters, editing/deletion and browser-local storage. |
+| [Shopping App](https://github.com/Vexora-Tech/shophub) | Editorial e-commerce storefront with search, filters, sorting, quick view, working cart and honest demo checkout. |
+| [Java DSA](https://github.com/Vexora-Tech/dsa-java) | Structured Java practice organised by topic, from programming fundamentals to recursion, linked lists, stacks, queues and greedy algorithms. |
 
-More projects: [Travel Adviser](https://github.com/Vexora-Tech/Travel-Adviser) · [neststay (Node.js + Express)](https://github.com/Vexora-Tech/Node.js-airbnb) · [Real-Time Weather App](https://github.com/Vexora-Tech/Real-Time-Weather-App) · [Quiz App](https://github.com/Vexora-Tech/Quiz-App)
+More projects: [Travel Adviser](https://github.com/Vexora-Tech/travel-adviser) · [neststay (Node.js + Express)](https://github.com/Vexora-Tech/neststay) · [Real-Time Weather App](https://github.com/Vexora-Tech/real-time-weather-app) · [Quiz App](https://github.com/Vexora-Tech/quiz-app)
 
 ## Tech stack
 
